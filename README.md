@@ -1,5 +1,11 @@
-# chn-patch
+# CHAOS;HEAD NOAH  — Русификатор
 
-Issue tracker and downloads for our CHAOS;HEAD NOAH Steam & GOG patch
+Страница русификатора для игры **CHAOS;HEAD NOAH**. Перевод создан на базе английского патча от **The Committee of 0**.
 
-See http://sonome.dareno.me/projects/chn-patch.html for details, contact information and instructions.
+## Скачать
+
+Актуальная версия и инструкция по установке — на странице [релизов](https://github.com/chaos-world-ru/chn-patch/releases).
+
+## Сообщество
+
+Обсудить перевод и задать вопросы можно в [нашем Discord](https://discord.com/invite/JMfQWMsHc).
